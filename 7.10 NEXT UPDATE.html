@@ -1,0 +1,270 @@
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Selamat Datang di Kelas 7.10 SMPN 17 Tangsel
+  </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Roboto', sans-serif;
+    }
+   /* Intro animation */
+   @keyframes fadeSlideIn {
+     0% {
+       opacity: 0;
+       transform: translateY(20px);
+     }
+     100% {
+       opacity: 1;
+       transform: translateY(0);
+     }
+   }
+   .intro-text {
+     animation: fadeSlideIn 1.5s ease forwards;
+   }
+   /* Colorful gradient text */
+   .gradient-text {
+     background: linear-gradient(90deg, #f59e0b, #10b981, #3b82f6, #8b5cf6);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+   }
+  </style>
+ </head>
+ <body class="bg-gradient-to-r from-pink-100 via-purple-100 to-blue-100 min-h-screen flex flex-col">
+  <div id="intro" class="fixed inset-0 bg-gradient-to-r from-purple-700 via-pink-600 to-indigo-700 flex items-center justify-center z-50">
+   <h1 class="intro-text text-4xl sm:text-5xl md:text-6xl font-extrabold text-white text-center px-6 max-w-4xl gradient-text drop-shadow-lg">
+    SELAMAT DATANG DI KELAS PENUH MURID BER PRETASI!
+   </h1>
+  </div>
+  <header class="bg-gradient-to-r from-indigo-600 via-purple-700 to-pink-600 text-white shadow-md">
+   <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+     <img alt="Logo SMPN 17 Tangsel berwarna biru dengan tulisan SMPN 17 Tangsel" class="w-12 h-12 rounded-full border-2 border-white" height="60" src="https://iili.io/FPFuEf2.jpg" width="60"/>
+     <h1 class="text-2xl font-bold drop-shadow-md">
+      Kelas 7.10 SMPN 17 Tangsel
+     </h1>
+    </div>
+    <nav class="hidden md:flex space-x-8 font-semibold">
+     <a class="hover:text-yellow-300 transition duration-300" href="#tentang">
+      Tentang Kami
+     </a>
+     <a class="hover:text-yellow-300 transition duration-300" href="#pengurus">
+      Pengurus Kelas
+     </a>
+     <a class="hover:text-yellow-300 transition duration-300" href="#prestasi">
+      Prestasi
+     </a>
+     <a class="hover:text-yellow-300 transition duration-300" href="#sekolah">
+      Tentang Sekolah
+     </a>
+     <a class="hover:text-yellow-300 transition duration-300" href="#kontak">
+      Kontak
+     </a>
+    </nav>
+    <button aria-label="Toggle menu" class="md:hidden focus:outline-none focus:ring-2 focus:ring-yellow-300" id="menu-btn">
+     <i class="fas fa-bars text-2xl"></i>
+    </button>
+   </div>
+   <nav class="hidden bg-gradient-to-r from-indigo-600 via-purple-700 to-pink-600 text-white px-6 py-4 space-y-3 md:hidden" id="mobile-menu">
+    <a class="block hover:text-yellow-300 transition duration-300 font-semibold" href="#tentang">
+     Tentang Kami
+    </a>
+    <a class="block hover:text-yellow-300 transition duration-300 font-semibold" href="#pengurus">
+     Pengurus Kelas
+    </a>
+    <a class="block hover:text-yellow-300 transition duration-300 font-semibold" href="#prestasi">
+     Prestasi
+    </a>
+    <a class="block hover:text-yellow-300 transition duration-300 font-semibold" href="#sekolah">
+     Tentang Sekolah
+    </a>
+    <a class="block hover:text-yellow-300 transition duration-300 font-semibold" href="#kontak">
+     Kontak
+    </a>
+   </nav>
+  </header>
+  <main class="flex-grow container mx-auto px-6 py-12">
+   <section class="text-center max-w-4xl mx-auto mb-16" id="tentang">
+    <h2 class="text-4xl font-extrabold text-pink-600 mb-4 drop-shadow-md">
+     Selamat Datang di Kelas 7.10
+    </h2>
+    <p class="text-lg text-purple-700 leading-relaxed">
+     Kelas 7.10 SMPN 17 Tangerang Selatan adalah tempat belajar yang penuh semangat dan kreativitas. Kami berkomitmen untuk menciptakan lingkungan belajar yang menyenangkan, mendukung, dan memotivasi setiap siswa untuk mencapai potensi terbaiknya. Bersama-sama, kami membangun masa depan yang cerah dengan nilai-nilai disiplin, kerja keras, dan kebersamaan.
+    </p>
+   </section>
+   <section class="max-w-5xl mx-auto mb-16" id="pengurus">
+    <h3 class="text-3xl font-bold text-purple-700 mb-8 text-center drop-shadow-md">
+     Pengurus Kelas 7.10
+    </h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Ketua Kelas 7.10 SMPN 17 Tangsel, Kinara Rafayazka Aylani, siswa laki-laki mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-pink-400 shadow-md" height="150" src="https://iili.io/FP9Ifx1.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-pink-800">
+       Ketua Kelas
+      </h4>
+      <p class="text-pink-700 font-medium">
+       Kinara Rafayazka Aylani
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Wakil Ketua Kelas 7.10 SMPN 17 Tangsel, Rafa, siswa laki-laki mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-purple-400 shadow-md" height="150" src="https://iili.io/FP9hrSR.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-purple-800">
+       Wakil Ketua Kelas
+      </h4>
+      <p class="text-purple-700 font-medium">
+       Rafa
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Bendahara 1 Kelas 7.10 SMPN 17 Tangsel, Ciara, siswa perempuan mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-blue-400 shadow-md" height="150" src="https://iili.io/FPHFFfV.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-blue-800">
+       Bendahara 1
+      </h4>
+      <p class="text-blue-700 font-medium">
+       Ciara
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Bendahara 2 Kelas 7.10 SMPN 17 Tangsel, Erlin, siswa perempuan mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-pink-400 shadow-md" height="150" src="https://iili.io/FPHIOFa.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-pink-800">
+       Bendahara 2
+      </h4>
+      <p class="text-pink-700 font-medium">
+       Erlin
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Sekretaris 1 Kelas 7.10 SMPN 17 Tangsel, Asrina, siswa perempuan mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-purple-400 shadow-md" height="150" src="https://iili.io/FP9z7Fj.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-purple-800">
+       Sekretaris 1
+      </h4>
+      <p class="text-purple-700 font-medium">
+       Asrina
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Sekretaris 2 Kelas 7.10 SMPN 17 Tangsel, Novia, siswa perempuan mengenakan seragam sekolah putih biru, tersenyum ramah" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-blue-400 shadow-md" height="150" src="https://iili.io/FPdkPjf.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-blue-800">
+       Sekretaris 2
+      </h4>
+      <p class="text-blue-700 font-medium">
+       Novia
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="max-w-5xl mx-auto mb-16" id="prestasi">
+    <h3 class="text-3xl font-bold text-pink-600 mb-8 text-center drop-shadow-md">
+     Prestasi Siswa Kelas 7.10
+    </h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Kinara Rafayazka Aylani, juara lomba karate, siswa laki-laki mengenakan seragam sekolah putih biru, tersenyum bangga dengan medali karate" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-pink-400 shadow-md" height="150" src="https://iili.io/FPq4iWN.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-pink-800">
+       Kinara Rafayazka Aylani
+      </h4>
+      <p class="text-pink-700 font-medium">
+       Juara Lomba Karate
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Abim, juara sepakbola, siswa laki-laki mengenakan seragam sekolah putih biru, tersenyum bangga memegang bola sepak" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-purple-400 shadow-md" height="150" src="https://iili.io/FPBx1wu.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-purple-800">
+       Abim
+      </h4>
+      <p class="text-purple-700 font-medium">
+       Juara Sepakbola
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Ciara, juara menari, siswa perempuan mengenakan seragam sekolah putih biru, tersenyum bangga dengan medali menari" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-blue-400 shadow-md" height="150" src="https://iili.io/FPBYMo7.jpg" width="150"/>
+      <h4 class="text-xl font-semibold text-blue-800">
+       Ciara
+      </h4>
+      <p class="text-blue-700 font-medium">
+       Juara Menari
+      </p>
+     </div>
+     <div class="bg-gradient-to-tr from-pink-200 via-purple-200 to-blue-200 rounded-lg shadow-lg p-6 text-center hover:scale-105 transform transition duration-300">
+      <img alt="Potret Gibran, juara sepakbola, siswa laki-laki mengenakan seragam sekolah putih biru, tersenyum bangga memegang bola sepak di lapangan" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-4 border-purple-400 shadow-md" height="150" src="https://hutaofiles.caliph.dev/file/1bf177501b8c8f45d5c96defc790169b/14f91e02a40ec33cea087289562691c8b85067f4843e16085309e113ae10ecc6" width="150"/>
+      <h4 class="text-xl font-semibold text-purple-800">
+       Gibran
+      </h4>
+      <p class="text-purple-700 font-medium">
+       Juara Sepakbola
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="max-w-5xl mx-auto mb-16" id="sekolah">
+    <h3 class="text-3xl font-bold text-purple-700 mb-8 text-center drop-shadow-md">
+     Tentang SMPN 17 Tangerang Selatan
+    </h3>
+    <p class="text-purple-800 text-lg leading-relaxed mb-6">
+     SMPN 17 Tangerang Selatan adalah salah satu sekolah menengah pertama yang berkomitmen untuk memberikan pendidikan berkualitas dan membentuk karakter siswa yang unggul. Sekolah ini memiliki fasilitas lengkap dan tenaga pengajar yang profesional serta berdedikasi tinggi.
+    </p>
+    <p class="text-purple-800 text-lg leading-relaxed mb-6">
+     Visi sekolah adalah menciptakan generasi muda yang cerdas, kreatif, dan berakhlak mulia. SMPN 17 Tangsel juga aktif mengadakan berbagai kegiatan ekstrakurikuler dan program pengembangan diri untuk mendukung potensi siswa secara menyeluruh.
+    </p>
+    <img alt="Gedung utama SMPN 17 Tangerang Selatan dengan halaman depan yang luas dan pepohonan hijau di sekitarnya pada hari cerah" class="rounded-lg shadow-lg mx-auto border-8 border-pink-400 border-purple-500 border-blue-500" height="400" src="https://iili.io/FPHa2Ll.jpg" width="800"/>
+   </section>
+   <section class="max-w-3xl mx-auto mb-12 bg-gradient-to-tr from-pink-100 via-purple-100 to-blue-100 rounded-lg shadow-lg p-8 border-4 border-pink-300" id="kontak">
+    <h3 class="text-3xl font-bold text-pink-700 mb-6 text-center drop-shadow-md">
+     Kontak Kami
+    </h3>
+    <form action="#" class="space-y-6" method="POST">
+     <div>
+      <label class="block text-pink-700 font-semibold mb-2" for="nama">
+       Nama
+      </label>
+      <input class="w-full border border-pink-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-500" id="nama" name="nama" placeholder="Masukkan nama Anda" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-pink-700 font-semibold mb-2" for="email">
+       Email
+      </label>
+      <input class="w-full border border-pink-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-500" id="email" name="email" placeholder="Masukkan email Anda" required="" type="email"/>
+     </div>
+     <div>
+      <label class="block text-pink-700 font-semibold mb-2" for="pesan">
+       Pesan
+      </label>
+      <textarea class="w-full border border-pink-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-500" id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini" required="" rows="4"></textarea>
+     </div>
+     <button class="w-full bg-pink-600 text-white font-semibold py-3 rounded-md hover:bg-pink-700 transition" type="submit">
+      Kirim Pesan
+     </button>
+    </form>
+   </section>
+  </main>
+  <footer class="bg-gradient-to-r from-indigo-600 via-purple-700 to-pink-600 text-white py-6 text-center drop-shadow-md">
+   <p>
+    © 2024 Kelas 7.10 SMPN 17 Tangerang Selatan. Semua hak cipta dilindungi.
+   </p>
+  </footer>
+  <script>
+   const menuBtn = document.getElementById('menu-btn');
+   const mobileMenu = document.getElementById('mobile-menu');
+   const intro = document.getElementById('intro');
+
+   menuBtn.addEventListener('click', () => {
+     mobileMenu.classList.toggle('hidden');
+   });
+
+   // Remove intro after animation
+   window.addEventListener('load', () => {
+     setTimeout(() => {
+       intro.style.transition = 'opacity 0.8s ease';
+       intro.style.opacity = '0';
+       setTimeout(() => {
+         intro.style.display = 'none';
+       }, 800);
+     }, 2500);
+   });
+  </script>
+ </body>
+</html>
